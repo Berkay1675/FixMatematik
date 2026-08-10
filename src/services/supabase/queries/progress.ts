@@ -16,5 +16,6 @@ export async function fetchWatchHistory(studentId: string): Promise<WatchHistory
     .order('last_watched_at', { ascending: false })
 
   if (error) throw error
-  return (data ?? []) as unknown as WatchHistoryEntry[]
+  const entries = (data ?? []) as unknown as WatchHistoryEntry[]
+  return entries.filter((entry) => entry.lesson?.course)
 }
