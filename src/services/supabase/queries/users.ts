@@ -13,6 +13,11 @@ export async function updateUserRole(userId: string, role: UserRole): Promise<vo
   if (error) throw error
 }
 
+export async function deleteProfile(userId: string): Promise<void> {
+  const { error } = await supabase.from('profiles').delete().eq('id', userId)
+  if (error) throw error
+}
+
 export async function fetchEnrollmentsForStudent(studentId: string): Promise<EnrollmentWithCourse[]> {
   const { data, error } = await supabase
     .from('enrollments')

@@ -4,7 +4,7 @@ export const SITE = {
   name: 'FixMatematik',
   tagline: 'Yeni Nesil Canlı Matematik Ekosistemi',
   description:
-    'Butik sınıflarda canlı ders, gerçek seviye analizi, uzman PDR desteği ve eksiksiz hazırlık sistemi.',
+    'Butik sınıflarda canlı ders, gerçek seviye analizi ve eksiksiz hazırlık sistemi.',
   url: 'https://fixmatematik.com',
 } as const
 

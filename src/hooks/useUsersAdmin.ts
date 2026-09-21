@@ -1,5 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import {
+  deleteProfile,
   enrollStudentInCourse,
   fetchAllProfilesAdmin,
   fetchEnrollmentsForStudent,
@@ -20,6 +21,14 @@ export function useUpdateUserRole() {
   const queryClient = useQueryClient()
   return useMutation({
     mutationFn: ({ userId, role }: { userId: string; role: UserRole }) => updateUserRole(userId, role),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: ['profiles'] }),
+  })
+}
+
+export function useDeleteProfile() {
+  const queryClient = useQueryClient()
+  return useMutation({
+    mutationFn: (userId: string) => deleteProfile(userId),
     onSuccess: () => queryClient.invalidateQueries({ queryKey: ['profiles'] }),
   })
 }

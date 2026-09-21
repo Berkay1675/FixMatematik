@@ -22,6 +22,7 @@ const homeworkSchema = z.object({
   course_id: z.string(),
   due_date: z.string().min(1, 'Tarih seçiniz.'),
   resource_url: z.string(),
+  solution_url: z.string(),
   is_active: z.boolean(),
 })
 
@@ -40,6 +41,7 @@ const emptyValues: HomeworkFormValues = {
   course_id: NO_COURSE,
   due_date: '',
   resource_url: '',
+  solution_url: '',
   is_active: true,
 }
 
@@ -65,6 +67,7 @@ export function HomeworkFormDialog({ open, onOpenChange, initialData }: Homework
           course_id: initialData.course_id ?? NO_COURSE,
           due_date: toLocalInputValue(initialData.due_date),
           resource_url: initialData.resource_url ?? '',
+          solution_url: initialData.solution_url ?? '',
           is_active: initialData.is_active,
         }
       : emptyValues,
@@ -75,6 +78,7 @@ export function HomeworkFormDialog({ open, onOpenChange, initialData }: Homework
       ...values,
       course_id: values.course_id === NO_COURSE ? null : values.course_id,
       resource_url: values.resource_url || null,
+      solution_url: values.solution_url || null,
       due_date: new Date(values.due_date).toISOString(),
     }
     try {
@@ -185,6 +189,19 @@ export function HomeworkFormDialog({ open, onOpenChange, initialData }: Homework
                   <FormLabel>Kaynak Bağlantısı (opsiyonel)</FormLabel>
                   <FormControl>
                     <Input placeholder="ör. bir PDF veya sayfa bağlantısı" {...field} />
+                  </FormControl>
+                  <FormMessage />
+                </FormItem>
+              )}
+            />
+            <FormField
+              control={form.control}
+              name="solution_url"
+              render={({ field }) => (
+                <FormItem>
+                  <FormLabel>Çözüm Bağlantısı (opsiyonel)</FormLabel>
+                  <FormControl>
+                    <Input placeholder="ör. çözüm PDF'i veya video bağlantısı" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>

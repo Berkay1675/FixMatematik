@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { BarChart3, CalendarClock, HeartHandshake, ListChecks, MessageCircleQuestion, Radio, Video } from 'lucide-react'
+import { BarChart3, CalendarClock, ListChecks, MessageCircleQuestion, Radio, Video } from 'lucide-react'
 import { Container } from '@/components/common/Container'
 import { SectionHeading } from '@/components/common/SectionHeading'
 import { Card, CardContent } from '@/components/ui/card'
@@ -7,7 +7,6 @@ import { Card, CardContent } from '@/components/ui/card'
 const FEATURES = [
   { icon: Radio, title: 'Canlı Dersler', description: 'Butik sınıflarda etkileşimli, gerçek zamanlı canlı ders deneyimi.' },
   { icon: CalendarClock, title: 'Haftalık Program', description: 'Düzenli, öngörülebilir haftalık ders ve tekrar programı.' },
-  { icon: HeartHandshake, title: 'PDR Desteği', description: 'Motivasyon ve çalışma planı için birebir PDR görüşmeleri.' },
   { icon: ListChecks, title: 'Konu Takibi', description: 'Her öğrenci için gerçek zamanlı konu ve kazanım takip paneli.' },
   { icon: BarChart3, title: 'Deneme Analizi', description: 'Detaylı, konu bazlı deneme sınavı analiz raporları.' },
   { icon: Video, title: 'Video Arşivi', description: 'Kaçırdığınız dersleri istediğiniz zaman tekrar izleyin.' },
@@ -21,7 +20,7 @@ export function WhyFixMatematik() {
         <SectionHeading
           eyebrow="Neden FixMatematik"
           title="Başarı için ihtiyacınız olan her şey tek platformda"
-          description="Canlı derslerden deneme analizine, PDR desteğinden video arşivine kadar eksiksiz bir hazırlık sistemi."
+          description="Canlı derslerden deneme analizine, konu takibinden video arşivine kadar eksiksiz bir hazırlık sistemi."
         />
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">

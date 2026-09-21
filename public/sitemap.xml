@@ -41,7 +41,7 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://fixmatematik.com/paketler/lgs-baslangic</loc>
+    <loc>https://fixmatematik.com/paketler/lgs-baslangic-paketi</loc>
     <lastmod>2026-07-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -53,16 +53,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://fixmatematik.com/paketler/yks-tyt-ayt</loc>
+    <loc>https://fixmatematik.com/paketler/lgs-baslangic</loc>
     <lastmod>2026-07-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://fixmatematik.com/paketler/test-paketi</loc>
-    <lastmod>2026-07-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://fixmatematik.com/blog/lgs-etkili-ders-calisma-teknikleri</loc>
+    <lastmod>2026-07-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fixmatematik.com/blog/8-sinif-matematik-konu-siralamasi</loc>
+    <lastmod>2026-07-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://fixmatematik.com/blog/lgs-matematik-netlerini-artirmanin-7-yolu</loc>
@@ -71,20 +77,50 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://fixmatematik.com/blog/yks-tyt-matematik-konu-siralamasi</loc>
-    <lastmod>2026-07-06</lastmod>
+    <loc>https://fixmatematik.com/blog/lgs-surecinde-veliler-ogrencisine-nasil-destek-olmali</loc>
+    <lastmod>2026-08-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://fixmatematik.com/blog/etkili-ders-calisma-teknikleri</loc>
-    <lastmod>2026-07-01</lastmod>
+    <loc>https://fixmatematik.com/blog/2027-lgs-matematik-hazirligina-nasil-baslanmali</loc>
+    <lastmod>2026-08-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://fixmatematik.com/blog/test-blog-yazisi-2</loc>
-    <lastmod>2026-07-13</lastmod>
+    <loc>https://fixmatematik.com/blog/7-siniftan-kalan-eksikler-lgs-matematigini-nasil-etkiler</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fixmatematik.com/blog/okullar-acilmadan-once-matematikte-hangi-konular-tekrar-edilmeli</loc>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fixmatematik.com/blog/lgs-matematik-calisma-programi-nasil-hazirlanir</loc>
+    <lastmod>2026-09-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fixmatematik.com/blog/8-sinifa-baslarken-matematikte-yapilan-5-hata</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fixmatematik.com/blog/online-matematik-dersi-secerken-veliler-nelere-dikkat-etmeli</loc>
+    <lastmod>2026-08-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fixmatematik.com/blog/okulun-ilk-haftasinda-lgs-matematik-calisma-duzeni</loc>
+    <lastmod>2026-09-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

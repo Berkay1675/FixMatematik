@@ -1,6 +1,6 @@
 import * as React from 'react'
 import toast from 'react-hot-toast'
-import { CheckCircle2, Link as LinkIcon, Loader2 } from 'lucide-react'
+import { CheckCircle2, FileCheck2, Link as LinkIcon, Loader2 } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Card, CardContent } from '@/components/ui/card'
 import { Switch } from '@/components/ui/switch'
@@ -71,17 +71,30 @@ export function HomeworkItem({ homework }: { homework: HomeworkWithCompletion })
 
         {homework.description ? <p className="text-muted-foreground leading-relaxed">{homework.description}</p> : null}
 
-        {homework.resource_url ? (
-          <a
-            href={homework.resource_url}
-            target="_blank"
-            rel="noreferrer"
-            className="text-primary inline-flex w-fit items-center gap-1.5 text-sm font-medium hover:underline"
-          >
-            <LinkIcon className="size-3.5" />
-            Kaynağı Aç
-          </a>
-        ) : null}
+        <div className="flex flex-wrap items-center gap-4">
+          {homework.resource_url ? (
+            <a
+              href={homework.resource_url}
+              target="_blank"
+              rel="noreferrer"
+              className="text-primary inline-flex w-fit items-center gap-1.5 text-sm font-medium hover:underline"
+            >
+              <LinkIcon className="size-3.5" />
+              Kaynağı Aç
+            </a>
+          ) : null}
+          {homework.solution_url ? (
+            <a
+              href={homework.solution_url}
+              target="_blank"
+              rel="noreferrer"
+              className="text-success inline-flex w-fit items-center gap-1.5 text-sm font-medium hover:underline"
+            >
+              <FileCheck2 className="size-3.5" />
+              Çözümü Gör
+            </a>
+          ) : null}
+        </div>
 
         <div className="flex flex-col gap-2">
           <Textarea

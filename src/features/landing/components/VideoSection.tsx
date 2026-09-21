@@ -13,11 +13,7 @@ export function VideoSection() {
   return (
     <section className="py-24">
       <Container className="flex flex-col gap-14">
-        <SectionHeading
-          eyebrow="Neden FixMatematik"
-          title="Sistemimizi videolarla keşfedin"
-          description="Canlı derslerden gerçek kesitler ve öğrenci deneyimleriyle FixMatematik'i daha yakından tanıyın."
-        />
+        <SectionHeading eyebrow="Neden FixMatematik" title="Sistemimizi videolarla keşfedin" />
 
         {isError ? (
           <ErrorState onRetry={() => refetch()} />

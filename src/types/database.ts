@@ -228,6 +228,7 @@ export type HomeworkRow = {
   description: string
   due_date: string
   resource_url: string | null
+  solution_url: string | null
   is_active: boolean
   created_at: string
 }

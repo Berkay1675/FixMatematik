@@ -84,7 +84,7 @@ export function Hero() {
   const headline = settings?.hero_headline ?? 'Yeni Nesil Canlı Matematik Ekosistemi'
   const subtitle =
     settings?.hero_subtitle ??
-    'Butik sınıflarda canlı ders, gerçek seviye analizi, uzman PDR desteği ve eksiksiz hazırlık sistemi.'
+    'Butik sınıflarda canlı ders, gerçek seviye analizi ve eksiksiz hazırlık sistemi.'
 
   return (
     <section className="relative overflow-hidden pt-16 pb-24 sm:pt-24 sm:pb-32">
